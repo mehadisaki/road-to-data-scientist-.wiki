@@ -1,6 +1,7 @@
 Welcome to the road-to-data-scientist- wiki!
 
 https://www.youtube.com/watch?v=eTxyviU0Ddo
+
 PYTHON BASICS
 
 Introduction to Python, The Scientific Libraries, Advanced Python Programming and the Pandas Section of Data and Empirics https://lectures.quantecon.org/py/
